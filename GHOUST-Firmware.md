@@ -1,5 +1,5 @@
-# This wiki is about the GHOUST Firmware
-It contains Information on how to setup the toolchain needed to compile your own GHOUST firmware.
+
+This wiki contains Information on how to setup the toolchain needed to compile your own GHOUST firmware.
 
 The Current firmware release (1.0) depends on the following Libraries and Frameworks
 
